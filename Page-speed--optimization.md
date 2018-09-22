@@ -2,6 +2,7 @@
 
 ## 无 CSS 阻塞 
 1. CSS inline
+2. 压缩 CSS
 
 ## 无 JavaScript 阻塞
 1. 合并 JavaScript
