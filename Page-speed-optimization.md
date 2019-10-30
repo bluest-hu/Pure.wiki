@@ -9,6 +9,8 @@
 2. 压缩 JavaScript
 2. JavaScript in footer
 
+## PWA 支持
+1. 添加缓存
 
 ## 推荐
 
